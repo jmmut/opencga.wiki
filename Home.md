@@ -1,30 +1,7 @@
-Welcome to the opencga wiki!
+Welcome to the OpenCGA wiki! The aim of this project is provide bioinformaticians with a framework for file management in Big Data environments. Its features will include uploading and downloading files to a repository, storing their information in a generic way (non-dependant of the original file-format) and retrieving this information efficiently.
 
+## Architecture
+For a description of the technologies OpenCGA is based on and many other implementation details, please visit the [architecture] (https://github.com/opencb/opencga/wiki/Architecture) section.
 
-
-"import"/"export": return file formats
-====================================
-http://imedina:8080/eva/study/1000g,ESV/export?1000g=s1,s2&ESV=s1,s4
-http://imedina:8080/opencga/rest/{storage/study}/public/1000g/1000g.vcf/export
-
-Query params:
- * "filters": region, samples, CT, SNV/INDEL,  ...
- * format: VCF, csv, ...
- * merge?  
-
-
-
-"queries by sample/study": returns objects (json/protobuf)
-====================================
-http://imedina:8080/opencga/rest/storage/public/1000g,ESV/query?1000g=s1,s2&ESV=s1,s2&region=3:444-6666
-
-Query params:
- * "filters": region, samples?, CT, SNV/INDEL,  ...
- * output type: json/protobuf
- *
-
-
-"queries by id": returns objects (json/protobuf)
-====================================
-http://imedina:8080/opencga/variation/rs666/fetch
-
+## Roadmap
+Do you want to know what's coming next? Please visit our [roadmap](https://github.com/opencb/opencga/wiki/Roadmap).
