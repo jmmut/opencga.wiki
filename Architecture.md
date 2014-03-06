@@ -22,4 +22,31 @@ Storing pre-calculated statistics allows to retrieve global information for a st
 
 **Note:** At this moment, only one VCF per study is accepted. If multiple VCF files are to be stored, they must be merged before.
 
+The Mongo collection establishes the relationships between variants and studies. It also stores the most commonly accessed variant statistics for each study. When translated to JSON, the schema would be something similar to the following:
+
+```javascript
+{
+ "position" : "1:123456",
+ "studies" : [ 
+    { 
+      "studyId" : "st1",  
+      "ref" : "A",
+      "alt" : [ "AT", "TT" ],
+      "stats" : {
+         "MAF" : 0.05,
+         "allele_maf" : "A",
+         "missing" : 2,
+         "genotype_count" : {
+            "0/0" : 12,
+            "0/1" : 23,
+            "./." : 2
+         }
+    },
+    { "studyId" : "st2", ...  }
+  ]
+}
+```
+
+
+
 ### Mongo-only backend
