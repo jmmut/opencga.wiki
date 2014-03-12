@@ -8,28 +8,62 @@ A data model for variants and alignments has been designed and implemented in Ja
 ## Data storage
 As many organizations involved in Big Data projects have done, we decided to use technologies such as Hadoop and MongoDB. Relatively small datasets can be stored in a Mongo-only backend, while those expecting a really high load of information could opt for a combination of both technologies, which we decided to name Monbase :)
 
-### Monbase (Mongo + HBase) backend
-This schema uses HBase for storing raw data and Mongo as an index for the HBase database. 
-
-In HBase, variants are stored in a table with a chr:position in each row. There are 2 column families, one (_data_) for storing the variant and samples information, and another one (_info_) for storing variant statistics in a certain study. 
-
-| Row Key               | Column Family: Data (d)           | Column Family: Info (i)    |
-| --------------------- | ----------------------------------| ---------------------------|
-| chromosome:position   | columns in the input file         | study statistics           |
-| 1:123456              | d:st1_ref = { A }<br/>d:st1_alt = { C }<br/>d:st1_NA001 = { GT : A/C, DP = 5 } | i:st1_stats = { MAF : 0.05, MGF : 0.20, miss : 10 }<br/>i:st2_stats = { MAF : 0.04, MGF : 0.15, miss : 2 } |
-
-Storing pre-calculated statistics allows to retrieve global information for a study very fast. Statistics for a subset of the samples in the study or for combinations of samples from multiple studies must be calculated on demand and won't be stored afterwards; saving all of them would not be affordable.
-
-**Note:** At this moment, only one VCF per study is accepted. If multiple VCF files are to be stored, they must be merged before.
-
-The Mongo collection establishes the relationships between variants and studies. It also stores the most commonly accessed variant statistics for each study. When translated to JSON, the schema would be something similar to the following:
+### Mongo-only backend
+This schema uses Mongo for storing all the raw data from the file. The Mongo collection establishes the relationships between variants and sources (typically files). It also stores the most commonly accessed variant statistics for each source. When translated to JSON, the schema would be something similar to the following:
 
 ```javascript
 {
  "position" : "1:123456",
- "studies" : [ 
-    { 
-      "studyId" : "st1",  
+ "sources" : [ 
+    {   
+      "sourceId" : "f1",  
+      "sourceName" : "file.vcf",
+      "ref" : "A",
+      "alt" : [ "AT", "TT" ],
+      "stats" : {
+         "MAF" : 0.05,
+         "allele_maf" : "A",
+         "missing" : 2,
+         "genotype_count" : {
+            "0/0" : 12,
+            "0/1" : 23,
+            "./." : 2
+         }
+      },
+      "samples" : [
+            "NA0001" : { "GT" : "0/1", "DP" : 15 },
+            "NA0002" : { "GT" : "1/1", "DP" : 12 },
+            "NA0002" : { "GT" : "0/1", "DP" : 13 },
+      ]
+    },
+    { "sourceId" : "f2", ...  }
+  ]
+}
+```
+
+Whether to store samples, statistics and variant effects can be configured.
+
+### Monbase (Mongo + HBase) backend
+This schema uses HBase for storing raw data and Mongo as an index for the HBase database. 
+
+In HBase, variants are stored in a table with a chr:position in each row. There are 2 column families, one (_data_) for storing the variant and samples information, and another one (_info_) for storing variant statistics in a certain file. 
+
+| Row Key               | Column Family: Data (d)           | Column Family: Info (i)    |
+| --------------------- | ----------------------------------| ---------------------------|
+| chromosome:position   | columns in the input file         | study statistics           |
+| 1:123456              | d:f1_ref = { A }<br/>d:st1_alt = { C }<br/>d:f1_NA001 = { GT : A/C, DP = 5 } | i:f1_stats = { MAF : 0.05, MGF : 0.20, miss : 10 }<br/>i:f1_stats = { MAF : 0.04, MGF : 0.15, miss : 2 } |
+
+Storing pre-calculated statistics allows to retrieve global information for a file very fast. Statistics for a subset of the samples in the file or for combinations of samples from multiple studies must be calculated on demand and won't be stored afterwards; saving all of them would not be affordable.
+
+The Mongo collection establishes the relationships between variants and files. It also stores the most commonly accessed variant statistics for each file. When translated to JSON, the schema would be something similar to the following:
+
+```javascript
+{
+ "position" : "1:123456",
+ "sources" : [ 
+    {   
+      "sourceId" : "f1",  
+      "sourceName" : "file.vcf",
       "ref" : "A",
       "alt" : [ "AT", "TT" ],
       "stats" : {
@@ -42,13 +76,10 @@ The Mongo collection establishes the relationships between variants and studies.
             "./." : 2
          }
     },
-    { "studyId" : "st2", ...  }
+    { "sourceId" : "f2", ...  }
   ]
 }
 ```
-
-### Mongo-only backend
-
 
 ## Fault Tolerance
 In order to keep memory usage under control, input files are processed and stored in batches of some thousands of variants. Since the process can fail in any batch, a mechanism for fault tolerance and rollback is necessary.
