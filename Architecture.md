@@ -51,7 +51,7 @@ In HBase, variants are stored in a table with a chr:position in each row. There 
 | Row Key               | Column Family: Data (d)           | Column Family: Info (i)    |
 | --------------------- | ----------------------------------| ---------------------------|
 | chromosome:position   | columns in the input file         | study statistics           |
-| 1:123456              | d:f1_ref = { A }<br/>d:st1_alt = { C }<br/>d:f1_NA001 = { GT : A/C, DP = 5 } | i:f1_stats = { MAF : 0.05, MGF : 0.20, miss : 10 }<br/>i:f1_stats = { MAF : 0.04, MGF : 0.15, miss : 2 } |
+| 1:123456              | d:f1_ref = { A }<br/>d:f1_alt = { C }<br/>d:f1_NA001 = { GT : A/C, DP = 5 } | i:f1_stats = { MAF : 0.05, MGF : 0.20, miss : 10 }<br/>i:f1_stats = { MAF : 0.04, MGF : 0.15, miss : 2 } |
 
 Storing pre-calculated statistics allows to retrieve global information for a file very fast. Statistics for a subset of the samples in the file or for combinations of samples from multiple studies must be calculated on demand and won't be stored afterwards; saving all of them would not be affordable.
 
