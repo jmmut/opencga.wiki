@@ -13,31 +13,87 @@ This schema uses Mongo for storing all the raw data from the file. The Mongo col
 
 ```javascript
 {
- "position" : "1:123456",
- "sources" : [ 
-    {   
-      "sourceId" : "f1",  
-      "sourceName" : "file.vcf",
-      "ref" : "A",
-      "alt" : [ "AT", "TT" ],
-      "stats" : {
-         "MAF" : 0.05,
-         "allele_maf" : "A",
-         "missing" : 2,
-         "genotype_count" : {
-            "0/0" : 12,
-            "0/1" : 23,
-            "./." : 2
-         }
-      },
-      "samples" : [
-            "NA0001" : { "GT" : "0/1", "DP" : 15 },
-            "NA0002" : { "GT" : "1/1", "DP" : 12 },
-            "NA0002" : { "GT" : "0/1", "DP" : 13 },
-      ]
-    },
-    { "sourceId" : "f2", ...  }
-  ]
+        "_id" : ObjectId("53207bebe41ada68993d75de"),
+        "id" : "rs12345",        
+        "chromosome" : "X",
+        "start" : 60034,
+        "end" : 60034,
+        "assembly": "GRCh37",
+        "length" : 1,
+        "ref" : "C",
+        "alt" : "A",
+        "type" : "SNV",
+        "hgvs" : [
+                        {"name": "X:g.64224271C>T", "type": "genomic"},
+                        {"name": "ENST00000581797.1:c.-73G>A", "type": "RNA"}
+        ],
+        "effect" : [
+                        {"geneName": "", "so": "regulatory_region_variant"},
+                        {"geneName": "BRCA2", "so": "coding_sequence_variant"}
+        ],       
+        "files" : [
+                {
+                        "fileId" : "chrX",
+                        "studyId" : "1000G",
+                        "attributes" : {
+                                "QUAL" : "256",
+                                "FILTER" : "PASS",
+                                "AA" : "...",
+                                "AC" : "117",
+                                "AF" : "0.05",
+                                "AFR_AF" : "0.09",
+                                "AMR_AF" : "0.05",
+                                "AN" : "2184",
+                                "ASN_AF" : "0.07",
+                                "AVGPOST" : "0.9664",
+                                "ERATE" : "0.0027",
+                                "EUR_AF" : "0.02",
+                                "LDAF" : "0.0610",
+                                "RSQ" : "0.7797",
+                                "THETA" : "0.0087",
+                                "VT" : "INDEL"
+                        },
+                        "samples" : [
+                                {
+                                    "id": "NA20818",
+                                    "attributes": {
+                                        "GL" : "0.00,-1.20,-22.90",
+                                        "GT" : "C|C",
+                                        "DS" : "0.000"
+                                    }
+                                },
+                                {
+                                    "id": "NA20819",
+                                    "attributes": {
+                                        "GL" : "0.00,-2.10,-34.30",
+                                        "GT" : "C|C",
+                                        "DS" : "0.000"
+                                    }
+                                },
+                                {
+                                    "id": "NA20826",
+                                    "attributes": {
+                                        "GL" : "0.00,-0.60,-11.40",
+                                        "GT" : "C|A",
+                                        "DS" : "0.000"
+                                    }
+                                }
+                        ],
+                        "stats" : {
+                                "maf" : 0.0535714291036129,
+                                "mgf" : 0.002747252816334367,
+                                "alleleMaf" : "A",
+                                "genotypeMaf" : "A|A",
+                                "missAllele" : 0,
+                                "missGenotypes" : 0,
+                                "genotypeCount" : {
+                                        "0/0" : 978,
+                                        "0/1" : 111,
+                                        "1/1" : 3
+                                }
+                        }
+                }
+        ]
 }
 ```
 
