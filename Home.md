@@ -1,4 +1,4 @@
-Welcome to the OpenCGA wiki!
+Welcome to the **OpenCGA** wiki!
 
 OpenCGA aims to provide a _Big Data_ storage engine and analysis framework for genomic scale data analysis of hundreds of TBs or even PBs. For this, we are exploring and using the most modern advanced technologies from different fields:
 * Big data: Apache Hadoop for big data processing and storage
