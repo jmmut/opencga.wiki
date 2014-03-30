@@ -1,4 +1,12 @@
-Welcome to the OpenCGA wiki! The aim of this project is provide bioinformaticians with a framework for file management in Big Data environments. Its features will include uploading and downloading files to a repository, storing their information in a generic way (non-dependant of the original file-format) and retrieving this information efficiently.
+Welcome to the OpenCGA wiki!
+
+OpenCGA aims to provide a _Big Data_ storage engine and analysis framework for genomic scale data analysis of hundreds of TBs or even PBs. For this, we are exploring and using the most modern advanced technologies from different fields:
+* Big data: Apache Hadoop for big data processing and storage
+* NoSQL
+* High-performance Computing (HPC)
+* HTML5 and RESTful web services
+
+Its features will include uploading and downloading files to a repository, storing their information in a generic way (non-dependant of the original file-format) and retrieving this information efficiently.
 
 ## Goals and Motivation
 
