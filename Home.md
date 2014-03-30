@@ -7,6 +7,7 @@ At this section you can find some useful links and information for researchers a
 * Data models: For a description of data models for representing Variant and alignment data visit...
 * Architecture: For a description of the technologies and architecture of OpenCGA and some other implementation details visit the [architecture] (https://github.com/opencb/opencga/wiki/Architecture) section.
 * Storage implementation: 
+* [[Releases and Roadmap]]
 
 ## Releases and Roadmap
 Do you want to know what's coming next? Please visit our [roadmap](https://github.com/opencb/opencga/wiki/Roadmap).
