@@ -1,5 +1,7 @@
 Contents:
 * [[Home]]
 * [[Goals and Motivation]]
-* [[Documentation]]
-* [[Technical Information]]
+* [[Technical Documentation]]
+* [[Developers]]
+* [[Example of uses]]
+* [[Releases and Roadmap]]
