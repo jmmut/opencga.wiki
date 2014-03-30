@@ -3,7 +3,7 @@
 * [[Goals and Motivation]]
 * [[Technical Documentation]]
 * [[Developers]]
-* [[Example of uses]]
+* [[Use Cases]]
 * [[Support]]
 * [[Releases and Roadmap]]
 * [[About]]
