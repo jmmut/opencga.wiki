@@ -15,6 +15,7 @@ If you want to see some projects using OpenCGA successfully, please visit the [[
 
 ## Platform Overview
 
+[[/images/OpenCGA_Infrastructure.png|alt=OpenCGA]]
 
 ## Technical Documentation Overview
 At this section you can find some useful links and information for researchers and software developers who are planning to deploy and/or integrating OpenCGA services with their software applications and tools. These are working documents:
