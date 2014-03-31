@@ -11,7 +11,7 @@ Plain access to the files stored in the system is simply not fast enough for giv
 * High-performance Computing (HPC) for computation-intensive analysis
 * HTML5 and RESTful web services for information retrieval and data visualization
 
-If you want to see some projects where OpenCGA has been successfully used, please visit the [[Use Cases]] section.
+If you want to see some projects using OpenCGA successfully, please visit the [[Use Cases]] section.
 
 ## Platform Overview
 
