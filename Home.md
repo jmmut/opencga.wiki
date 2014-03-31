@@ -26,7 +26,7 @@ This dual schema will always allow to download the original files from the archi
 
 Apache Hadoop could be considered the _de facto_ standard for Big Data analysis. OpenCGA will allow several ways of accessing and analyzing a file using Hadoop. First, by storing a file in an HDFS filesystem, it is be possible to read it directly and run Map/Reduce jobs. If its data is also saved to a HBase database, real-time queries could also be executed.
 
-It is important to note that, although the diagram shows the storage and analysis subsystems as completely separated, Hadoop uses the same machines for data storage and computation in order to reduce network traffic and improve efficiency.
+It is important to note that the storage and analysis subsystems are not completely separated: Hadoop uses the same machines for data storage and computation in order to reduce network traffic and improve efficiency.
 
 Users do not have direct access to the storage and analysis subsystems, but they access data using a web services API. This provides both an homogeneous way of presenting the information and a security layer that can be easily implemented and improved.
 
