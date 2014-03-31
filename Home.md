@@ -1,14 +1,15 @@
 Welcome to the **OpenCGA** wiki!
 
-OpenCGA aims to provide a _Big Data_ storage engine and analysis framework for genomic scale data analysis of hundreds of TBs or even PBs. For this, we are exploring and using the most modern advanced technologies from different fields:
-* Big data: Apache Hadoop for big data processing and storage
-* NoSQL
-* High-performance Computing (HPC)
-* HTML5 and RESTful web services
+OpenCGA is an open-source project that aims to provide a _Big Data_ storage engine and analysis framework for genomic scale data analysis of hundreds of terabytes or even petabytes. For users, its main features will include uploading and downloading files to a repository, storing their information in a generic way (non-dependant of the original file-format) and retrieving this information efficiently. For developers, it will be a platform for supporting the most used bioinformatics file formats and accelerating the development of visualization and analysis applications.
 
-Its features will include uploading and downloading files to a repository, storing their information in a generic way (non-dependant of the original file-format) and retrieving this information efficiently.
+There already exist some platforms with the same objectives as OpenCGA. However, they are focused on representing strictly the information from the files they stored. OpenCGA, on the other side, not only includes this information, but its generic databases include extra fields of interest and allow to combine data from different studies seamlessly.
 
-OpenCGA is an open-source project ...
+Plain access to the files stored in the system is simply not fast enough for giving a real-time, interactive user experience. For this reason, we are exploring and using the most modern advanced technologies from different fields:
+
+* Different NoSQL databases for storage. Users can choose which database fits bets its current infrastructure and data size
+* Apache Hadoop for big data processing and storage
+* High-performance Computing (HPC) for computation-intensive analysis
+* HTML5 and RESTful web services for information retrieval and data visualization
 
 ## Platform Overview
 
