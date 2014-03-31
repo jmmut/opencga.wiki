@@ -32,9 +32,10 @@ Users do not have direct access to the storage and analysis subsystems, but they
 
 ## Technical Documentation Overview
 At this section you can find some useful links and information for researchers and software developers who are planning to deploy and/or integrating OpenCGA services with their software applications and tools. These are working documents:
-* Data models: For a description of data models for representing Variant and alignment data visit...
-* Architecture: For a description of the technologies and architecture of OpenCGA and some other implementation details visit the [architecture] (https://github.com/opencb/opencga/wiki/Architecture) section.
-* Storage implementation: 
+
+* [[Data models]]: Describes data models for representing Variant and alignment data.
+* [[Architecture]]: Describes the technologies and architecture of OpenCGA and some other implementation details.
+* [[Storage implementation]]: Describes how the data models are mapped to the different database backends (Mongo and HBase).
 * Download and install
 * [[Releases and Roadmap]]: Do you want to know what's coming next? Please visit our
 
