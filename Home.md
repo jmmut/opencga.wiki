@@ -39,21 +39,4 @@ At this section you can find some useful links and information for researchers a
 * [[Releases and Roadmap]]: Do you want to know what's coming next? Please visit our
 
 ##Getting Involved
-Examples:
-http://www.chromium.org/getting-involved
-
-http://tomcat.apache.org/getinvolved.html
-
-## Technical Documentation Overview
-At this section you can find some useful links and information for researchers and software developers who are planning to deploy and/or integrating OpenCGA services with their software applications and tools. These are working documents:
-* Data models: For a description of data models for representing Variant and alignment data visit...
-* Architecture: For a description of the technologies and architecture of OpenCGA and some other implementation details visit the [architecture] (https://github.com/opencb/opencga/wiki/Architecture) section.
-* Storage implementation: 
-* Download and install
-* [[Releases and Roadmap]]: Do you want to know what's coming next? Please visit our
-
-##Getting Involved
-Examples:
-http://www.chromium.org/getting-involved
-
-http://tomcat.apache.org/getinvolved.html
+OpenCGA is an open-source project and as such, we welcome everyone who wants to contribute in any way they can :) Helping with the development, documentation or testing and bug reporting are always useful! If you want to get involved in some way, please join our mailing list opencb@googlegroups.com.
