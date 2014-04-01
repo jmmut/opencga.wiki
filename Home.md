@@ -36,7 +36,7 @@ At this section you can find some useful links and information for researchers a
 * [[Data models]]: Describes data models for representing Variant and alignment data.
 * [[Architecture]]: Describes the technologies and architecture of OpenCGA and some other implementation details.
 * [[Storage implementation]]: Describes how the data models are mapped to the different database backends (Mongo and HBase).
-* [[Releases and Roadmap]]: Do you want to know what's coming next? Please visit our
+* [[Releases and Roadmap]]: Do you want to know what's coming next?
 * Download and install: Please have a look at the [README file](https://github.com/opencb/opencga/blob/develop/README.md) in the repository.
 
 ##Getting Involved
