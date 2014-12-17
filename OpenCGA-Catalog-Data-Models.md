@@ -24,16 +24,6 @@ For more specific information about the Java data models you can browse the **so
               "description": "Test project",
               "organization": "ACME",
               "status": "",
-              "diskUsage": 0,
-              "acl": [
-                {
-                  "userId": "*",
-                  "read": false,
-                  "write": false,
-                  "execute": false,
-                  "delete": false
-                }
-              ],
               "studies": [],
               "attributes": {}
             }
