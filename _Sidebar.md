@@ -1,5 +1,5 @@
 **General**
-* [[Overview]]
+* [[Home]]
 * [[Goals and Motivation]]
 * [[Architecture]]
 * [[Releases and Downloads]]
