@@ -1,11 +1,13 @@
 **General**
 * [[Home]]
 * [[Architecture]]
- * [[OpenCGA Catalog]]
- * [[OpenCGA Storage Engine Framework]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
 * [[Who is using it]]
+
+**Documentation**
+* [[OpenCGA Catalog]]
+* [[OpenCGA Storage Engine Framework]]
 
 **Tutorials**
 * [[Installation]]
