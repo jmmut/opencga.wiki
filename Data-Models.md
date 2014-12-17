@@ -4,5 +4,5 @@ Data model for variants and alignments have been designed and implemented in Jav
 
 ## Implementation
 Different data models have been implemented specifically for OpenCGa or are taken from related projects such as [CellBase](https://github.com/opencb/cellbase) or [Biodata](https://github.com/opencb/biodata), these are:
-* OpenCGA Catalog:
-* These models have been implemented in the [Biodata](https://github.com/opencb/biodata) project. Please visit its wiki for more detailed information.
+* **OpenCGA Catalog**: 
+* **OpenCB Biodata**: these models have been implemented in the [Biodata](https://github.com/opencb/biodata) project. Please visit its wiki for more detailed information.
