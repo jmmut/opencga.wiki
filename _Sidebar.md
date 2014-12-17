@@ -9,6 +9,7 @@
 **Documentation**
 * [[OpenCGA Catalog]]
 * [[OpenCGA Storage Engine Framework]]
+* [[Data Models]]
 
 **Tutorials**
 * [[Installation]]
