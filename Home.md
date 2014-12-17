@@ -12,7 +12,7 @@ Plain access to the files stored in the system is simply not fast enough for giv
 
 If you want to see some projects using OpenCGA successfully, please visit the [[Use Cases]] section.
 
-## Platform Overview
+# Platform Overview
 
 The image below show a global view of the infrastructure used by OpenCGA. When a file is uploaded to the system, it is stored in:
 
