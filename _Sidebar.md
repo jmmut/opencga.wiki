@@ -1,5 +1,6 @@
 **General**
 * [[Overview]]
+* [[Goals and Motivation]]
 * [[Architecture]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
