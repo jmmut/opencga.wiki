@@ -1,4 +1,0 @@
-
-Google Groups
-
-Reporting bugs
