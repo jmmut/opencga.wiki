@@ -1,0 +1,1 @@
+OpenCGA is an open source project and freely available.
