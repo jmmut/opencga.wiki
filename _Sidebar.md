@@ -4,7 +4,7 @@
 * [[Architecture]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
-* [[Who is using it]]
+* [[Who is using OpenCGA]]
 
 **Documentation**
 * [[OpenCGA Catalog]]
