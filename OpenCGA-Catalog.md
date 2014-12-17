@@ -13,7 +13,9 @@ The main tasks of the Catalog are to provide:
 This information can be store and retrieve using a Java or a RESTful web services API.
 
 # Data Models
-In this section you can find the most relevant entities in the Catalog:
+In this section you can find a brief description of the most relevant entities. For more detailed information about the data models such as Java source code, examples and the JSON Schemas you can visit **[[OpenCGA Catalog Data Models]]** page.
+
+The most relevant entities in OpenCGA Catalog are:
 * User
 * Project
 * Study
@@ -21,7 +23,7 @@ In this section you can find the most relevant entities in the Catalog:
 * Job
 * Sample
 
-You can find a more information, Java source code, some examples and the JSON Schemas at [[OpenCGA Catalog Data Models]] page.
+
 
 # Implementation
 Java and RESTful APIs
