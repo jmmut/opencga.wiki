@@ -6,6 +6,7 @@
 # Data Models
 Entities
 JSON Schema en Jackson
+
 [[OpenCGA Catalog Data Models]]
 
 # Implementation
