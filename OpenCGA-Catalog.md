@@ -5,7 +5,8 @@
 
 # Data Models
 Entities
-JSON Schema e Jackson
+JSON Schema en Jackson
+[[OpenCGA Catalog Data Models]]
 
 # Implementation
 Java and RESTful APIs
