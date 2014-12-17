@@ -1,1 +1,1 @@
-OpenCGA is an open source project and freely available.
+OpenCGA is an open source project and it is freely available.
