@@ -4,10 +4,15 @@
 
 
 # Data Models
-Entities
-JSON Schema en Jackson
+In this section you can find the most relevant entities in the Catalog:
+* User
+* Project
+* Study
+* File
+* Job
+* Sample
 
-[[OpenCGA Catalog Data Models]]
+You can find a more information, Java source code, some examples and the JSON Schemas at [[OpenCGA Catalog Data Models]] page.
 
 # Implementation
 Java and RESTful APIs
