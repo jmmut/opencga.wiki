@@ -58,7 +58,7 @@ For more detailed information about the Java data models you can browse the **so
 )-->
 
 Some fields can be found in many objects:
-* _id_: Numerical identifier unique in the whole Catalog. 
+* _id_: Numerical positive identifier unique in the whole Catalog. 
 * _attributes_: Any well-formed Json object. Used to storage custom information.
 * _lastActivity_: Used to optimize queries. 
 []: # (For a _lastActivity_ known value, if the value matches with the stored, it is not necessary to)  
@@ -74,14 +74,14 @@ This is the root level of the hierarchy. It represents any people registered in 
 Most relevant fields are:
 * _id_: Alphanumerical string identifier. This is the only non-numerical Id. 
 * _status_: Accepted account status:
-  * _ACTIVE_: 
-  * _BANNED_: 
-  * _DELETED_: 
-  * _ACTIVATION_PENDING_: 
+  * `ACTIVE`: 
+  * `BANNED`: 
+  * `DELETED`: 
+  * `ACTIVATION_PENDING`: 
 * _role_: Accepted role values:
-  * _ADMIN_:
-  * _USER_:
-  * _ANONYMOUS_:
+  * `ADMIN`:
+  * `USER`:
+  * `ANONYMOUS`:
 * _tools_:
 
 Example:
@@ -121,17 +121,34 @@ Example:
   ]
 }
 ```
-> \* _In this example the array of studies has been omitted. Will be explained below_
+> \* _In this example the array of studies and tools have been omitted. Will be explained below_
+
+### Project
+
+### Session
+Register every login and logout made by the user. The sessionId is valid only while the field `logout` is empty.
 
 ## Study
-Main Catalog object. A study is a set of, among others, files, jobs and samples. All the elements in a study share **location**, **cypher** and **sharing options** (ACLs).
+Main Catalog object. A study is a set of, among others, files, jobs and samples. All the files in a study share **location**, **cypher** and **sharing options** (ACLs).
 
-* _type_:
+Most relevant fields are:
+* _type_:  (to cohort?)
+  * `CASE_SET`:
+  * `CONTROL_SET`:
+  * `CASE_CONTROL`:
+  * `PAIRED`:
+  * `FAMILY`:
+  * `TRIO`:
+* _stats_:  (to cohort?)
 * _status_:
-* _diskUsage_:
-* _cipher_:
-* _uri_:
+  * `ACTIVE`:
+* _diskUsage_: Sum of the diskUsage of all files in the study. 
+* _cipher_: Mechanism used to cypher all files in study. Accepted values:
+  * `NONE`: Without encryption.
+  * `AES_256`: _Unimplemented_
+* _uri_: Location of the study. An URI is required instead of a Path because the study could be in different hosts and file systems.
 
+Example:
 ```json
 {
   "id": 15,
@@ -145,11 +162,12 @@ Main Catalog object. A study is a set of, among others, files, jobs and samples.
   "lastActivity": "20141215182938",
   "diskUsage": 0,
   "cipher": "NONE",
-  "acl": [],
-  "experiments": [],
-  "files": [],
-  "jobs": [],
-  "samples": [],
+  "acl": [ ],
+  "experiments": [ ],
+  "files": [ ],
+  "jobs": [ ],
+  "samples": [ ],
+  "uri": "hdfs:///data/opencga/catalog2/users/jcoll/projects/14/15/",
   "datasets": [
     {
       "id": 0,
@@ -157,16 +175,50 @@ Main Catalog object. A study is a set of, among others, files, jobs and samples.
       "creationDate": "20141215182938",
       "description": " ... ",
       "files": [ 26, 27, 28, 29, 35, 36, 38],
-      "attributes": {}
+      "attributes": { }
     }
   ],
-  "variableSets": [],
-  "uri": "hdfs:///data/opencga/catalog2/users/jcoll/projects/14/15/",
-  "stats": {},
-  "attributes": {}
+  "cohorts": [ ],
+  "variableSets": [ ],
+  "stats": { },
+  "attributes": { }
 }
 ```
+> \* _In this example the array of files, jobs and samples have been omitted. Will be explained below_
+
+### Dataset
+### Cohort
+### VariableSet and Variable
+
+
 ## File
+
+Most relevant fields are:
+* _type_: Accepted values:
+  * `FILE`: Any real file stored in the file system. 
+  * `FOLDER`: File container.
+  * `INDEX`: Not a real file. Represents a indexed file in a [**OpenCGA-Storage Engine**](https://github.com/opencb/opencga/wiki/OpenCGA-Storage-Engine-Framework).
+* _format_:
+  * `PLAIN`:
+  * `GZIP`:
+  * `BINARY`:
+  * `IMAGE`:
+  * `EXECUTABLE`:
+* _bioformat_:
+  * `VARIANT`:
+  * `ALIGNMENT`:
+  * `SEQUENCE`:
+  * `NONE`:
+* _status_: File status. For more information, go to [**File life cycle**](). Accepted values: 
+  * `UPLOADING`: The file is being uploaded.
+  * `UPLOADED`: Whole file uploaded. It has to be moved to the final destination.
+  * `INDEXING`: The file is being indexed.
+  * `READY`: File is ready to use.
+  * `DELETING`: Deletion pending.
+  * `DELETED`: Deleted file. Irreversible deletion.
+* _jobId_ and _experimentId_: Specifies the source of the file. A file can be generated from a job or an experiment. 
+
+Example:
 ```json
 {
   "id" : 3,
@@ -190,8 +242,8 @@ Main Catalog object. A study is a set of, among others, files, jobs and samples.
 ```
 ## Job
 
+Example:
 ```json
-
 {
   "id" : 138,
   "name" : "Test job",
@@ -237,6 +289,8 @@ Main Catalog object. A study is a set of, among others, files, jobs and samples.
 ```
 ## Sample
 
+
+Example:
 ```json
 {
   "id" : 19,
