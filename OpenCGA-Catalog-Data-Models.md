@@ -63,15 +63,16 @@ Some fields can be found in many objects:
 * _lastActivity_: Used to optimize queries. 
 []: # (For a _lastActivity_ known value, if the value matches with the stored, it is not necessary to)  
 
-<!--(Comentario
-Comentario
-)-->
 
 ## User and Project 
 This is the root level of the hierarchy. It represents any people registered in the system.
 
+<!--(Add Regex?
+`^[_A-Za-z0-9-\\+]+$`
+)-->
+
 Most relevant fields are:
-* _id_: Alphanumerical string identifier. This is the only non-numerical Id. <!--(`^[_A-Za-z0-9-\\+]+$`)-->
+* _id_: Alphanumerical string identifier. This is the only non-numerical Id. 
 * _status_: Accepted account status:
   * _ACTIVE_: 
   * _BANNED_: 
@@ -123,7 +124,7 @@ Example:
 > \* _In this example the array of studies has been omitted. Will be explained below_
 
 ## Study
-Main Catalog object. A study is a set of, <!--(inter alia)--> among others, files, jobs and samples. All the elements in a study share **location**, **cypher** and **sharing options** (ACLs).
+Main Catalog object. A study is a set of, among others, files, jobs and samples. All the elements in a study share **location**, **cypher** and **sharing options** (ACLs).
 
 * _type_:
 * _status_:
