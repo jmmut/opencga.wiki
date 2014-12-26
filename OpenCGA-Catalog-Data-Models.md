@@ -57,10 +57,10 @@ For more detailed information about the Java data models you can browse the **so
   * [Individual](#sample)
 )-->
 
-Some fields can be found in many objects:
-* _id_: Numerical positive identifier unique in the whole Catalog. 
-* _attributes_: Any well-formed Json object. Used to storage custom information.
-* _lastActivity_: Used to optimize queries. 
+Some fields can be found in many different objects:
+* _id_: a numeric positive identifier which is unique in the whole Catalog. This _id_ can be used in the API and REST web services.
+* _attributes_: this field can be used by different applications using OpenCGA to store custom information, any well-formed JSON object is accepted.
+* _lastActivity_: this field reports when was the last time the data was updated, this is useful when updating a web client interface. 
 []: # (For a _lastActivity_ known value, if the value matches with the stored, it is not necessary to)  
 
 
@@ -145,7 +145,7 @@ Most relevant fields are:
 * _diskUsage_: Sum of the diskUsage of all files in the study. 
 * _cipher_: Mechanism used to cypher all files in study. Accepted values:
   * `NONE`: Without encryption.
-  * `AES_256`: _Unimplemented_
+  * `AES_256`: _not implemented yet_
 * _uri_: Location of the study. An URI is required instead of a Path because the study could be in different hosts and file systems.
 
 Example:
