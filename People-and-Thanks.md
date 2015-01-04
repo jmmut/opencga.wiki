@@ -1,10 +1,10 @@
 
 # Project leadership and funding
 OpenCGA (and the rest of OpenCB) project was started by Ignacio Medina in Dr. Joaquin Dopazo group at CIPF (see below). The first developers from Dopazo's group to be actively involved were:
-* Ignacio Medina: Project creator, Bioinformatician and Software Architect and Project Manager, currently at EBI Variation
-* Joaquin Tarraga: Software Engineer and HPC Developer, currently at CIPF.
-* Francisco Salavert: Software Engineer and Web Developer, currently at CIPF.
-* Cristina Y. Gonzalez: Software Engineer and HPC Developer, currently at EBI Variation.
+* Ignacio Medina (imedina@ebi.ac.uk): Project creator, Bioinformatician and Software Architect and Project Manager, currently at EBI Variation
+* Joaquin Tarraga (jtarraga@cipf.es): Software Engineer and HPC Developer, currently at CIPF.
+* Francisco Salavert (fsaslavert@cipf.es): Software Engineer and Web Developer, currently at CIPF.
+* Cristina Y. Gonzalez (cyenyxe@ebi.ac.uk) : Software Engineer and HPC Developer, currently at EBI Variation.
 
 # Main contributors
 Contributors are just sorted chronologically.
