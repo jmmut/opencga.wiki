@@ -3,7 +3,7 @@
 OpenCGA (and the rest of OpenCB) project was started by Ignacio Medina in Dr. Joaquin Dopazo group at CIPF (see below). The first developers from Dopazo's group to be actively involved were:
 * Ignacio Medina (imedina@ebi.ac.uk): Project creator, Bioinformatician and Software Architect and Project Manager, currently at EBI Variation
 * Joaquin Tarraga (jtarraga@cipf.es): Software Engineer and HPC Developer, currently at CIPF.
-* Francisco Salavert (fsaslavert@cipf.es): Software Engineer and Web Developer, currently at CIPF.
+* Francisco Salavert (fsalavert@cipf.es): Software Engineer and Web Developer, currently at CIPF.
 * Cristina Y. Gonzalez (cyenyxe@ebi.ac.uk) : Software Engineer and HPC Developer, currently at EBI Variation.
 
 # Main contributors
@@ -23,6 +23,6 @@ Contributors are sorted chronologically.
 * F. Javier Lopez (fjlopez@ebi.ac.uk): Software Engineer and Bioinformatician
 
 ## Platelet Biology Group (University of Cambridge)
-[Dr. Stefan Graf](http://platelets.group.cam.ac.uk/people/stefan-graf) is since 2014 a main collaborator and a very important contributor. They are actively involved in big data storage and analysis for genomic variant using Hadoop technologies. Some people partially involved:
+**[Dr. Stefan Graf](http://platelets.group.cam.ac.uk/people/stefan-graf)** is since 2014 a main collaborator and a very important contributor. They are actively involved in big data storage and analysis for genomic variant using Hadoop technologies. Some people partially involved:
 * Matthias Haimel (mh719@cam.ac.uk): Software Engineer
 
