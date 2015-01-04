@@ -21,5 +21,4 @@
 * [[Issue Tracking]]
 * [[Mailing List]]
 * [[License]]
-* [[People]]
-* [[Thanks]]
+* [[People and Thanks]]
