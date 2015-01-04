@@ -7,7 +7,7 @@ OpenCGA (and the rest of OpenCB) project was started by Ignacio Medina in Dr. Jo
 * Cristina Y. Gonzalez (cyenyxe@ebi.ac.uk) : Software Engineer and HPC Developer, currently at EBI Variation.
 
 # Main contributors
-Contributors are just sorted chronologically.
+Contributors are sorted chronologically.
 
 ## Computational Genomics (CIPF)
 **[Computational Genomics](http://bioinfo.cipf.es/)** department at CIPF is led by **Dr. Joaquin Dopazo**. He has been a crucial contributor to all OpenCB project (not only OpenCGA) since the beginning (about 2012-2013) in many different ways. Today he and his team are still playing an important role in both providing ideas and feature development. They also contribute developing **[BierApp](http://bierapp.babelomics.org/)** tool for gene and genomic variant prioritization which is likely to be one of the most advanced web applications implemented over OpenCGA. Some people involved at partial time are:
