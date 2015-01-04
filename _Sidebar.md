@@ -19,7 +19,7 @@
 **About**
 * [[Contributing]]
 * [[Issue Tracking]]
-* [[Mailing Lista]]
+* [[Mailing List]]
 * [[License]]
 * [[People]]
 * [[Thanks]]
