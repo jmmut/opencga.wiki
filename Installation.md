@@ -1,4 +1,5 @@
 WORK IN PROGRESS:
+
 Install java 1.7
 Install apache tomcat 8
 Install mongodb 
