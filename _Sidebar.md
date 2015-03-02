@@ -17,6 +17,7 @@
 **Tutorials**
 * [[Installation]]
 * [[Indexing and Querying Variant Data]]
+* [[Variant Annotation and stats]]
 * [[RESTful Web Service API]]
 
 **About**
