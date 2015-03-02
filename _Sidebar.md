@@ -15,7 +15,7 @@
 * [[Data Models]]
 
 **Tutorials**
-* [[Installation]]
+* [[Download and Installation]]
 * [[Indexing and Querying Variant Data]]
 * [[Variant Annotation and Stats]]
 * [[RESTful Web Service API]]
