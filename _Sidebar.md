@@ -7,8 +7,8 @@
 * [[Who is using OpenCGA]]
 
 **Documentation**
-* [[OpenCGA Catalog]]
 * [[OpenCGA Analysis]]
+* [[OpenCGA Catalog]]
 * [[OpenCGA Storage Engine]]
 * [[OpenCGA Server]]
 * [[OpenCGA Command Line]]
