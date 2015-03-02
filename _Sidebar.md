@@ -8,7 +8,9 @@
 
 **Documentation**
 * [[OpenCGA Catalog]]
-* [[OpenCGA Storage Engine Framework]]
+* [[OpenCGA Analysis]]
+* [[OpenCGA Storage Engine]]
+* [[OpenCGA Server]]
 * [[Data Models]]
 
 **Tutorials**
