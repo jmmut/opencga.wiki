@@ -3,6 +3,7 @@ VCF can be indexed executing either using the implemented pipeline in the CLI or
 
 ##### Using the Command Line Interface
 OpenCGA provides two ways of indexing VCF data:
+
 1. OpenCGA Analysis: this a higher level CLI that uses OpenCGA Catalog
 2. OpenCGA Storage: this a low level CLI completely independent of OpenCGA Catalog. You should this this one of you already have a metadata server and only needs a Storage Indexing capabilities.
 
