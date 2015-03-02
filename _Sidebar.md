@@ -11,11 +11,12 @@
 * [[OpenCGA Analysis]]
 * [[OpenCGA Storage Engine]]
 * [[OpenCGA Server]]
+* [[OpenCGA Command Line]]
 * [[Data Models]]
 
 **Tutorials**
 * [[Installation]]
-* [[Command line]]
+* [[Indexing and Querying Variant Data]]
 * [[RESTful Web Service API]]
 
 **About**
