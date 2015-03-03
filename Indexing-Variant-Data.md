@@ -14,10 +14,3 @@ Work in progess, not ready yet.
 
 
 ##### Using Java API
-
-
-### Querying Variants
-
-##### Using the Command Line Interface
-
-##### Using Java API
