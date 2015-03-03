@@ -4,6 +4,7 @@
 * [[Architecture]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
+* [[RESTful web services]]
 * [[Who is using OpenCGA]]
 
 **Documentation**
@@ -18,7 +19,7 @@
 * [[Download and Installation]]
 * [[Indexing and Querying Variant Data]]
 * [[Variant Annotation and Stats]]
-* [[RESTful web services]]
+* [[Using RESTful web services]]
 
 **About**
 * [[Contributing]]
