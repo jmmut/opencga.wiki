@@ -1,7 +1,6 @@
 **General**
 * [[Home]]
 * [[Goals and Motivation]]
-* [[System overview]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
 * [[Who is using OpenCGA]]
