@@ -1,19 +1,20 @@
 **General**
 * [[Home]]
 * [[Goals and Motivation]]
-* [[Architecture]]
-* [[RESTful web services]]
+* [[System overview]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
 * [[Who is using OpenCGA]]
 
 **Documentation**
+* [[Architecture]]
 * [[OpenCGA Analysis]]
 * [[OpenCGA Catalog]]
 * [[OpenCGA Storage Engine]]
 * [[OpenCGA Server]]
 * [[OpenCGA Command Line]]
 * [[Data Models]]
+* [[RESTful web services]]
 
 **Tutorials**
 * [[Download and Installation]]
