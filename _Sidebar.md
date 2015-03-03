@@ -2,9 +2,9 @@
 * [[Home]]
 * [[Goals and Motivation]]
 * [[Architecture]]
+* [[RESTful web services]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
-* [[RESTful web services]]
 * [[Who is using OpenCGA]]
 
 **Documentation**
