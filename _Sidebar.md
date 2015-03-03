@@ -1,12 +1,12 @@
 **General**
 * [[Home]]
 * [[Goals and Motivation]]
+* [[Architecture]]
 * [[Releases and Downloads]]
 * [[Roadmap]]
 * [[Who is using OpenCGA]]
 
 **Documentation**
-* [[Architecture]]
 * [[OpenCGA Analysis]]
 * [[OpenCGA Catalog]]
 * [[OpenCGA Storage Engine]]
