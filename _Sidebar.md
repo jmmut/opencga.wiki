@@ -18,7 +18,8 @@
 **Tutorials**
 * [[Download and Installation]]
 * [[Indexing and Querying Variant Data]]
-* [[Variant Annotation and Stats]]
+* [[Variant Annotation]]
+* [[Creating Variant Stats]]
 * [[Creating a new Storage Engine plugin]]
 * [[Using RESTful web services]]
 
