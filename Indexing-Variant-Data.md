@@ -1,5 +1,5 @@
 ### Indexing VCF files
-VCF can be indexed executing either using the implemented pipeline in the CLI or using the Java API. Indexing data happens in two consecutive steps: _transformation_ and _load_. During the _transformation_ the VCF data is normalized and converted into an internal variant data model (see [[Data Models]]). During the _load_ this normalized and validated file will be loaded in the active database plugin.
+VCF can be indexed executing either using the implemented pipeline in the CLI or using the Java API. The aim of this indexation is allow making queries over the indexed data. Indexing data happens in two consecutive steps: _transformation_ and _load_. During the _transformation_ the VCF data is normalized and converted into an internal variant data model (see [[Data Models]]). During the _load_ this normalized and validated file will be loaded in the active storage engine plugin. For more information about the indexation process, see [[OpenCGA Storage Engine]].
 
 
 > :construction::construction: This section is **Under construction** :construction::construction:
@@ -13,13 +13,15 @@ OpenCGA provides two ways of indexing VCF data:
 2. OpenCGA Storage: this is a low level CLI completely independent of OpenCGA Catalog. You should use this one if you already have a metadata server and only needs a Storage Indexing capabilities.
 
 ###### OpenCGA Analysis and Catalog
-Work in progess, not ready yet.
+Work in progress, not ready yet.
 
 ###### OpenCGA Storage
-:warning: This CLI is a low level CLI. Any metadata record will be done by this application.
+:warning: This CLI is a low level CLI. Any metadata record must be done by the application.
 
 [//]: # (This may be the most platform independent comment)
 
-A VCF indexation can be done in one or two steps, depending on if you want to delay the database load or not. It is more illustrative to do the two steps indexation, 
+A VCF indexation can be done in one or two steps, depending on if you want to delay the database load or not. 
+[//]: # (It is more illustrative to do the two steps indexation)
+
 
  
