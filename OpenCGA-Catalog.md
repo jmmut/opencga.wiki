@@ -23,7 +23,50 @@ The most relevant entities in OpenCGA Catalog are:
 * Job
 * Sample
 
+# Authentication
+Catalog uses a pluggable mechanism for authentication. Depending on the requirements of the project and the configuration of the organization, the different pluggins available are:
 
+ * Catalog's own database
+ * :construction: _LDAP_ :construction:
+ * :construction: _Kerberos_ :construction:
+
+# Authorization
+Catalog defines a set of Access Control Lists in different elements, providing a full customizable authorization mechanism. The elements that contains ACLs are: Project, Study, File and Sample. These ACLs are hierarchically redden in order to determine the permission from a user over some data. The authorization for a specific action over an element requires that all the elements in the hierarchy accepts the action. Entries on the ACL of an element relates a specific user with the actions he can do. There is a special ACL entry (default) that is applied when do not exist an entry for a user. 
+
+
+# File management
+
+In order to preserve the consistency of the metadata over the set of files related to a project or a study, Catalog have to be able to have access to files. The tracking can be done by different ways:
+
+ * Copy or Move data into the “Catalog main root”. From this moment, the data will be managed by Catalog, and all the file operations will be done by Catalog (move, renaming, etc…).
+
+ * Synchronizing a study directory. When creating a Study, a study location URI can be defined. :construction: _At the creation process, Catalog scans the folder and records the information to start tracking files. Any modification of this directory (and subdirectories) without notify Catalog will create an inconsistent state of the metadata._ :construction:
+<!-- Feature available on OpenCGA 0.6.0 -->
+
+ * Synchronizing a single file. :construction: _The most flexible (and expensive) way of synchronizing data is the single file tracking. Providing the URI for a file or directory, it can be included into Catalog. The only restrictions over this way of synchronizing are: The file have to be accessible to Catalog, and, if the file is renamed, moved or modified, Catalog have to be notified._ :construction:
+
+To specify the physical location of a file, Catalog uses URI. With the different data managers (**IOManager**), Catalog can manage resources under different file protocols (specified by the URI schema): `file://` (**PosixIOMAnager**), :construction: `hdfs://` (**HdfsIOManager**), :construction: `i://` (**IRodsIOManager**), ...
+
+
+### Read files
+All files can be used as input for analysis tools. Also, depending on some configurable thresholds, some basic read operations can be done using:
+
+ * `grep`
+ * `head`
+ * `tail`
+
+<!--
+### Modify files
+Only for very small files, to edit txt files or similar.
+ * From analysis tools
+ * `diff` `patch`
+ * `append`
+
+### File status
+
+# Job tracker
+
+-->
 
 # Implementation
 Java and RESTful APIs
