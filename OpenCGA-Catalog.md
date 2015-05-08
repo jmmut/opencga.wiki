@@ -15,13 +15,17 @@ This information can be store and retrieve using a Java or a RESTful web service
 # Data Models
 In this section you can find a brief description of the most relevant entities. For more detailed information about the data models such as Java source code, examples or the JSON Schemas you can visit **[[OpenCGA Catalog Data Models]]** page.
 
+<a href="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png">
+<img src="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png" width="500">
+</a>
+
 The most relevant entities in OpenCGA Catalog are:
-* User
-* Project
-* Study
-* File
-* Job
-* Sample
+* User: Contains all the data related to a user account.
+* Project: Group of related studies.
+* Study: Main work space set. Contain files, jobs and samples.
+* File: Any submitted or generated file
+* Job: Analysis jobs executed with the files from the study.
+* Sample: Related with the files
 
 # Authentication
 Catalog uses a pluggable mechanism for authentication. Depending on the requirements of the project and the configuration of the organization, the different pluggins available are:
