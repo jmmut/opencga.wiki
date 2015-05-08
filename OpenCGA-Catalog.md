@@ -72,6 +72,13 @@ Only for very small files, to edit txt files or similar.
 
 -->
 
+# Sample annotation
+
+<a href="https://www.lucidchart.com/publicSegments/view/554ca520-a564-494c-9321-0e7e0a004a17/image.png">
+<img src="https://www.lucidchart.com/publicSegments/view/554ca520-a564-494c-9321-0e7e0a004a17/image.png" width="500">
+</a>
+
+
 # Implementation
 Java and RESTful APIs
 microservice in the future
