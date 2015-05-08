@@ -4,6 +4,11 @@ In this section will be explained all the data models used in Catalog.
 
 For more detailed information about the Java data models you can browse the **source code** at [**Java beans**](https://github.com/opencb/opencga/tree/feature/catalog/opencga-catalog/src/main/java/org/opencb/opencga/catalog/beans) or take a look at the [**JSON Schemas**](#json-schemas).
 
+
+<a href="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png">
+<img src="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png" width="70%">
+</a>
+
 * [**User**](#user-and-project)
   * Project
     * [**Study**](#study)
@@ -21,6 +26,7 @@ For more detailed information about the Java data models you can browse the **so
       * Cohort
   * [**Tool**](#tool)
     * Manifest
+
 
 <!--(
 * **[User](#user-and-project)**
