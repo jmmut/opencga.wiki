@@ -1,16 +1,15 @@
 ### Overview
-
-A genomic data analysis platform needs to store and integrate different resources and information of the data and the analysis. **OpenCGA Catalog** aims to collect and integrate all the relevant information for executing the analysis such as _users_, _studies_, _file_, _jobs_ or _samples_.
+A genomic data analysis platform need to keep track of different resources such as metadata of files, sample annotations or jobs. **OpenCGA Catalog** aims to collect and integrates all the information needed for executing genomic analysis, this information is organized in five main entities: _users_, _studies_, _file_, _jobs_ and _samples_.
 
 The main tasks of the Catalog are to provide:
-* Authentication and authorization
-* Collaboration
-* File audit
+* Authentication and authorization to resources such as files or samples
+* Collaborative environment
+* File audit to keep track of files and metadata
 * Analysis and Jobs
 * Sample annotation
 * Security
 
-This information can be store and retrieve using a Java or a RESTful web services API.
+All this information can be store and retrieved using a Java or a RESTful web services API.
 
 ### Data Models
 In this section you can find a brief description of the most relevant entities. For more detailed information about the data models such as Java source code, examples or the JSON Schemas you can visit **[[OpenCGA Catalog Data Models]]** page.
