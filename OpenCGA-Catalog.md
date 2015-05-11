@@ -16,7 +16,7 @@ This information can be store and retrieve using a Java or a RESTful web service
 In this section you can find a brief description of the most relevant entities. For more detailed information about the data models such as Java source code, examples or the JSON Schemas you can visit **[[OpenCGA Catalog Data Models]]** page.
 
 <a href="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png">
-<img src="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png" width="500">
+<img src="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png" width="60%">
 </a>
 
 The most relevant entities in OpenCGA Catalog are:
@@ -51,7 +51,6 @@ In order to preserve the consistency of the metadata over the set of files relat
 
 To specify the physical location of a file, Catalog uses URI. With the different data managers (**IOManager**), Catalog can manage resources under different file protocols (specified by the URI schema): `file://` (**PosixIOMAnager**), :construction: `hdfs://` (**HdfsIOManager**), :construction: `i://` (**IRodsIOManager**), ...
 
-
 ### Read files
 All files can be used as input for analysis tools. Also, depending on some configurable thresholds, some basic read operations can be done using:
 
@@ -66,8 +65,13 @@ Only for very small files, to edit txt files or similar.
  * `diff` `patch`
  * `append`
 
-### File status
+-->
+### File life cycle
 
+<a href="https://www.lucidchart.com/publicSegments/view/554d31ad-d750-4d12-b2bf-270f0a00c2b4/image.png">
+<img src="https://www.lucidchart.com/publicSegments/view/554d31ad-d750-4d12-b2bf-270f0a00c2b4/image.png" width="60%">
+
+<!--
 # Job tracker
 
 -->
@@ -75,7 +79,7 @@ Only for very small files, to edit txt files or similar.
 # Sample annotation
 
 <a href="https://www.lucidchart.com/publicSegments/view/554ca520-a564-494c-9321-0e7e0a004a17/image.png">
-<img src="https://www.lucidchart.com/publicSegments/view/554ca520-a564-494c-9321-0e7e0a004a17/image.png" width="500">
+<img src="https://www.lucidchart.com/publicSegments/view/554ca520-a564-494c-9321-0e7e0a004a17/image.png" width="60%">
 </a>
 
 
