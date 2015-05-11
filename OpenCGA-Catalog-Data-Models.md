@@ -1,4 +1,4 @@
-# Catalog Data Models Definition
+### Catalog Data Models Definition
 
 In this section will be explained all the data models used in Catalog. 
 
@@ -62,7 +62,7 @@ For more detailed information about the Java data models you can browse the **so
   * [Individual](#sample)
 )-->
 
-### Commons fields
+##### Commons fields
 There are some fields that can be found in many of the different data models, these are:
 * _id_: a numeric positive identifier which is unique in the whole Catalog. This _id_ can be used in the API and REST web services.
 * _attributes_: this field can be used by different applications using OpenCGA to store custom information, any well-formed JSON object is accepted.
@@ -70,7 +70,7 @@ There are some fields that can be found in many of the different data models, th
 []: # (For a _lastActivity_ known value, if the value matches with the stored, it is not necessary to)  
 
 
-## User and Project 
+#### User and Project 
 This is the root level of the hierarchy. It represents any people registered in the system.
 
 <!--(Add Regex?
@@ -129,12 +129,12 @@ Example:
 ```
 > \* _In this example the array of studies and tools have been omitted. Will be explained below_
 
-### Project
+##### Project
 
-### Session
+##### Session
 Register every login and logout made by the user. The sessionId is valid only while the field `logout` is empty.
 
-## Study
+#### Study
 Main Catalog object. A study is a set of, among others, files, jobs and samples. All the files in a study share **location**, **cypher** and **sharing options** (ACLs).
 
 Most relevant fields are:
@@ -192,12 +192,12 @@ Example:
 ```
 > \* _In this example the array of files, jobs and samples have been omitted. Will be explained below_
 
-### Dataset
-### Cohort
-### VariableSet and Variable
+##### Dataset
+##### Cohort
+##### VariableSet and Variable
 
 
-## File
+##### File
 
 Most relevant fields are:
 * _type_: Accepted values:
@@ -246,7 +246,7 @@ Example:
   "attributes" : { }
 }
 ```
-## Job
+##### Job
 
 Example:
 ```json
@@ -293,7 +293,7 @@ Example:
   }
 }
 ```
-## Sample
+##### Sample
 
 
 Example:
@@ -322,6 +322,3 @@ Example:
 }
 
 ```
-
-
-# JSON Schemas
