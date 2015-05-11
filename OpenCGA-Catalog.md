@@ -1,4 +1,4 @@
-# Overview
+### Overview
 
 A genomic data analysis platform needs to store and integrate different resources and information of the data and the analysis. **OpenCGA Catalog** aims to collect and integrate all the relevant information for executing the analysis such as _users_, _studies_, _file_, _jobs_ or _samples_.
 
@@ -12,7 +12,7 @@ The main tasks of the Catalog are to provide:
 
 This information can be store and retrieve using a Java or a RESTful web services API.
 
-# Data Models
+### Data Models
 In this section you can find a brief description of the most relevant entities. For more detailed information about the data models such as Java source code, examples or the JSON Schemas you can visit **[[OpenCGA Catalog Data Models]]** page.
 
 <a href="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png">
@@ -27,7 +27,7 @@ The most relevant entities in OpenCGA Catalog are:
 * Job: Analysis jobs executed with the files from the study.
 * Sample: Related with the files
 
-# Authentication
+### Authentication
 Catalog uses a pluggable mechanism for authentication. Depending on the requirements of the project and the configuration of the organization, the different pluggins available are:
 
  * Catalog's own database
@@ -38,7 +38,7 @@ Catalog uses a pluggable mechanism for authentication. Depending on the requirem
 Catalog defines a set of Access Control Lists in different elements, providing a full customizable authorization mechanism. The elements that contains ACLs are: Project, Study, File and Sample. These ACLs are hierarchically redden in order to determine the permission from a user over some data. The authorization for a specific action over an element requires that all the elements in the hierarchy accepts the action. Entries on the ACL of an element relates a specific user with the actions he can do. There is a special ACL entry (default) that is applied when do not exist an entry for a user. 
 
 
-# File management
+### File management
 
 In order to preserve the consistency of the metadata over the set of files related to a project or a study, Catalog have to be able to have access to files. The tracking can be done by different ways:
 
@@ -51,7 +51,7 @@ In order to preserve the consistency of the metadata over the set of files relat
 
 To specify the physical location of a file, Catalog uses URI. With the different data managers (**IOManager**), Catalog can manage resources under different file protocols (specified by the URI schema): `file://` (**PosixIOMAnager**), :construction: `hdfs://` (**HdfsIOManager**), :construction: `i://` (**IRodsIOManager**), ...
 
-### Read files
+##### Read files
 All files can be used as input for analysis tools. Also, depending on some configurable thresholds, some basic read operations can be done using:
 
  * `grep`
@@ -59,31 +59,31 @@ All files can be used as input for analysis tools. Also, depending on some confi
  * `tail`
 
 <!--
-### Modify files
+##### Modify files
 Only for very small files, to edit txt files or similar.
  * From analysis tools
  * `diff` `patch`
  * `append`
 
 -->
-### File life cycle
+##### File life cycle
 
 <a href="https://www.lucidchart.com/publicSegments/view/554d31ad-d750-4d12-b2bf-270f0a00c2b4/image.png">
 <img src="https://www.lucidchart.com/publicSegments/view/554d31ad-d750-4d12-b2bf-270f0a00c2b4/image.png" width="80%">
 
 <!--
-# Job tracker
+### Job tracker
 
 -->
 
-# Sample annotation
+### Sample annotation
 
 <a href="https://www.lucidchart.com/publicSegments/view/554ca520-a564-494c-9321-0e7e0a004a17/image.png">
 <img src="https://www.lucidchart.com/publicSegments/view/554ca520-a564-494c-9321-0e7e0a004a17/image.png" width="80%">
 </a>
 
 
-# Implementation
+### Implementation
 Java and RESTful APIs
 microservice in the future
 MongoDB implementation (plugin postregsql) and collection schema
