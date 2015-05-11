@@ -5,6 +5,7 @@
 * [[Releases and Downloads]]
 * [[Roadmap]]
 * [[Who is using OpenCGA]]
+* [[About]]
 
 **Documentation**
 * [[OpenCGA Analysis]]
