@@ -13,7 +13,7 @@
 * [[OpenCGA Catalog]]
 * [[OpenCGA Storage Engine]]
 * [[OpenCGA Server]]
-* [[OpenCGA Command Line]]
+* [[Command Line]]
 * [[Data Models]]
 * [[RESTful web services]]
 
