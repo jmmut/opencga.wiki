@@ -2,8 +2,9 @@
 ### Project leadership and funding
 OpenCGA -as the rest of OpenCB- project was started by Ignacio Medina at Dr. Joaquin Dopazo group at CIPF (http://bioinfo.cipf.es/). Today OpenCGA is actively developed at Computational Biology Lab at HPC Service (University of Cambridge, UK). The main developers are:
 * Ignacio Medina (imedina@ebi.ac.uk): Software Architect, Bioinformatician and Project Manager (HPC Service, University Cambridge)
-* Cristina Y. Gonzalez (cyenyxe@ebi.ac.uk) : Software Engineer and HPC Developer (EBI Variation)
 * Jacobo Coll (jacobo.coll-moragon@genomicsengland.co.uk): Software Developer (Genomics England)
+* Cristina Y. Gonzalez (cyenyxe@ebi.ac.uk): Software Engineer and HPC Developer (EBI Variation)
+* Jose M. Mut (jmmut@ebi.ac.uk): Software Developer (EBI Variation)
 
 ### Main contributors
 Contributors are sorted chronologically.
