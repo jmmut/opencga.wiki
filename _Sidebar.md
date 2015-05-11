@@ -5,6 +5,7 @@
 * [[Releases and Downloads]]
 * [[Roadmap]]
 * [[Who is using OpenCGA]]
+* [[People and Thanks]]
 * [[About]]
 
 **Documentation**
@@ -24,10 +25,3 @@
 * [[Creating Variant Stats]]
 * [[Creating a new Storage Engine plugin]]
 * [[Using RESTful web services]]
-
-**About**
-* [[Contributing]]
-* [[Issue Tracking]]
-* [[Mailing List]]
-* [[License]]
-* [[People and Thanks]]
