@@ -11,7 +11,7 @@ The main tasks of the Catalog are to provide:
 
 All this information can be store and retrieved using a Java or a RESTful web services API.
 
-### Data Models
+### Data Models (version 0.5)
 In this section you can find a brief description of the most relevant entities. For more detailed information about the data models such as Java source code, examples or the JSON Schemas you can visit **[[OpenCGA Catalog Data Models]]** page.
 
 <a href="https://www.lucidchart.com/publicSegments/view/554c9ff4-dc18-416b-9eb5-62f10a0049ca/image.png">
@@ -30,8 +30,6 @@ The most relevant entities in OpenCGA Catalog are:
 Catalog uses a pluggable mechanism for authentication. Depending on the requirements of the project and the configuration of the organization, the different pluggins available are:
 
  * Catalog's own database
- * :construction: _LDAP_ :construction:
- * :construction: _Kerberos_ :construction:
 
 ### Authorization
 Catalog defines a set of Access Control Lists in different elements, providing a full customizable authorization mechanism. The elements that contains ACLs are: Project, Study, File and Sample. These ACLs are hierarchically redden in order to determine the permission from a user over some data. The authorization for a specific action over an element requires that all the elements in the hierarchy accepts the action. Entries on the ACL of an element relates a specific user with the actions he can do. There is a special ACL entry (default) that is applied when do not exist an entry for a user. 
